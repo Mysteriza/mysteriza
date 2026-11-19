@@ -1,12 +1,12 @@
 <div align="center">
   <img src="./assets/Hand%20Wave.gif" width="40px" />
-  <h1>Hi, I'm Riza</h1>
-      
+  <h1>Hi, I'm Sukmana Riza</h1>
+
   <p>
-    <a href="https://github.com/mysteriza">
-      <img src="https://img.shields.io/github/followers/mysteriza?label=Followers&style=social" alt="GitHub followers" />
+    <a href="https://github.com/sukmanariza">
+      <img src="https://img.shields.io/github/followers/sukmanariza?label=Followers&style=social" alt="GitHub followers" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=mysteriza&label=Visitors&color=0e75b6&style=flat" alt="Visitors" />
+    <img src="https://komarev.com/ghpvc/?username=sukmanariza&label=Visitors&color=0e75b6&style=flat" alt="Visitors" />
   </p>
 </div>
 
@@ -24,26 +24,25 @@
 <td width="55%">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_Work-Available-brightgreen?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Role-Ordinary_User-0077B5?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Role-Intern%20%40%20Layanan%20Cerdas%20Indonesia-0077B5?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Interest-IoT-FF6B35?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Learning-Cybersecurity-E63946?style=for-the-badge&logoColor=white" />
 </p>
 
 <br>
 
-**🎯 Currently Vibing With**  
+**🎯 Currently Vibing With**
 Web Development | IoT Projects | Security Research | AI Experiments
 
-**🎬 When I'm Not Coding**  
+**🎬 When I'm Not Coding**
 Watching Movies | IoT Tinkering | Pentesting Tools
 
 <br>
 
 🌐 Check out my <a href="https://mysteriza.my.id"><strong>portfolio</strong></a> for projects, resume, and certificates
 
-**💼 Open to Work**
-Available for freelance, internship, and full-time roles in Web Development
+**🧑‍💻 Currently**
+Interning at **Layanan Cerdas Indonesia**, working on web development and monitoring tooling.
 
 </td>
 </tr>
@@ -73,6 +72,8 @@ Available for freelance, internship, and full-time roles in Web Development
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/-Gemini_AI-4285F4?style=flat&logo=google&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
@@ -93,26 +94,25 @@ Available for freelance, internship, and full-time roles in Web Development
 
 ---
 
-### 💜 My Favorite Projects
+### 🔨 Now Building
 
-| Area | Project | What it is |
+| Area | Repository | What it is |
 |---|---|---|
-| Web | [split-bill-web](https://github.com/Mysteriza/split-bill-web) | Bill-splitting app with Next.js, TypeScript, and Tailwind CSS |
-| IoT | [ESP8266Display-BME680](https://github.com/Mysteriza/ESP8266Display-BME680) | Portable offline environmental monitor: ESP8266, OLED display, BME680 sensor |
-| Security | [handshakeCracker](https://github.com/Mysteriza/handshakeCracker) | WPA/WPA2 handshake auditing with aircrack-ng and hashcat |
-| AI | [echolens](https://github.com/Mysteriza/echolens) | YouTube comment analyzer using IndoBERT and Gemini |
-| Extensions | [ClearOnStart](https://github.com/Mysteriza/ClearOnStart) | Chrome extension that clears history, cache, and form data on startup, no telemetry |
-| Extensions | [URLSweep](https://github.com/Mysteriza/URLSweep) | Chrome extension that strips tracking parameters from URLs |
-| Firmware | [firmware](https://github.com/Mysteriza/firmware) | Active contributor to Bruce Firmware (ESP32), custom `my-reaper` UI/UX branch, forked from `BruceDevices/firmware` |
+| AI | [face-recognition-attendance](https://github.com/sukmanariza/face-recognition-attendance) | Offline face recognition and daily attendance with InsightFace, ONNX Runtime, SQLite, and PySide6 — a learning project |
+| Web | [MagangHub-Ekstensi-Monev](https://github.com/sukmanariza/MagangHub-Ekstensi-Monev) | Monitoring and evaluation tooling from my internship |
+| Firmware | [firmware](https://github.com/sukmanariza/firmware) | Fork of Bruce Firmware (ESP32), where I work on UI/UX and WiFi features |
 
 ---
 
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <picture>
-    <img src="github-metrics.svg" alt="GitHub Metrics" />
-  </picture>
+  <img src="https://github-readme-stats.vercel.app/api?username=sukmanariza&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukmanariza&layout=compact&hide_border=true" alt="Top languages" height="165" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=sukmanariza&hide_border=true" alt="GitHub streak" />
 </div>
 
 ---
@@ -128,5 +128,5 @@ Available for freelance, internship, and full-time roles in Web Development
 ---
 
 <div align="center">
-  <p>⭐️ From <a href="https://mysteriza.my.id">Mysteriza</a></p>
+  <p>⭐️ From <a href="https://mysteriza.my.id">Sukmana Riza</a></p>
 </div>
