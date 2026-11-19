@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/Hand%20Wave.gif" width="40px" />
-  <h1>Hi, I'm Sukmana Riza</h1>
+  <h1>Hi, I'm Riza</h1>
 
   <p>
     <a href="https://github.com/sukmanariza">
@@ -99,7 +99,7 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 | Area | Repository | What it is |
 |---|---|---|
 | AI | [face-recognition-attendance](https://github.com/sukmanariza/face-recognition-attendance) | Offline face recognition and daily attendance with InsightFace, ONNX Runtime, SQLite, and PySide6 — a learning project |
-| Web | [MagangHub-Ekstensi-Monev](https://github.com/sukmanariza/MagangHub-Ekstensi-Monev) | Monitoring and evaluation tooling from my internship |
+| Web | [MagangHub-Ekstensi-Monev](https://github.com/sukmanariza/MagangHub-Ekstensi-Monev) | AI-powered Chrome extension that fills Monev attendance for MagangHub interns |
 | Firmware | [firmware](https://github.com/sukmanariza/firmware) | Fork of Bruce Firmware (ESP32), where I work on UI/UX and WiFi features |
 
 ---
@@ -128,5 +128,5 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 ---
 
 <div align="center">
-  <p>⭐️ From <a href="https://mysteriza.my.id">Sukmana Riza</a></p>
+  <p>⭐️ From <a href="https://mysteriza.my.id">Riza</a></p>
 </div>
