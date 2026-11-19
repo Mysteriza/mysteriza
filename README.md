@@ -24,7 +24,9 @@
 <td width="55%">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Intern%20%40%20Layanan%20Cerdas%20Indonesia-0077B5?style=for-the-badge&logoColor=white" />
+  <a href="https://layanancerdas.id">
+    <img src="https://img.shields.io/badge/Role-Intern%20%40%20Layanan%20Cerdas%20Indonesia-0077B5?style=for-the-badge&logoColor=white" alt="Intern at Layanan Cerdas Indonesia" />
+  </a>
   <img src="https://img.shields.io/badge/Interest-IoT-FF6B35?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Learning-Cybersecurity-E63946?style=for-the-badge&logoColor=white" />
 </p>
