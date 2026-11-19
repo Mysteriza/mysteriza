@@ -107,7 +107,7 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sukmanariza&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sukmanariza&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukmanariza&layout=compact&hide_border=true" alt="Top languages" height="165" />
 </div>
 
