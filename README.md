@@ -3,10 +3,10 @@
   <h1>Hi, I'm Riza</h1>
 
   <p>
-    <a href="https://github.com/sukmanariza">
-      <img src="https://img.shields.io/github/followers/sukmanariza?label=Followers&style=social" alt="GitHub followers" />
+    <a href="https://github.com/mysteriza">
+      <img src="https://img.shields.io/github/followers/mysteriza?label=Followers&style=social" alt="GitHub followers" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=sukmanariza&label=Visitors&color=0e75b6&style=flat" alt="Visitors" />
+    <img src="https://komarev.com/ghpvc/?username=mysteriza&label=Visitors&color=0e75b6&style=flat" alt="Visitors" />
   </p>
 </div>
 
@@ -100,21 +100,21 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 
 | Area | Repository | What it is |
 |---|---|---|
-| AI | [face-recognition-attendance](https://github.com/sukmanariza/face-recognition-attendance) | Offline face recognition and daily attendance with InsightFace, ONNX Runtime, SQLite, and PySide6 — a learning project |
-| Web | [MagangHub-Ekstensi-Monev](https://github.com/sukmanariza/MagangHub-Ekstensi-Monev) | AI-powered Chrome extension that fills Monev attendance for MagangHub interns |
-| Firmware | [firmware](https://github.com/sukmanariza/firmware) | Fork of Bruce Firmware (ESP32), where I work on UI/UX and WiFi features |
+| Firmware | [firmware](https://github.com/Mysteriza/firmware) | Fork of Bruce Firmware (ESP32), where I work on UI/UX and WiFi features |
+| Web | [CCTV-Monitoring](https://github.com/Mysteriza/CCTV-Monitoring) | Real-time CCTV monitoring for Bandung traffic, built with JavaScript and deployed on Cloudflare Pages |
+| IoT | [ESP8266Display-BME680](https://github.com/Mysteriza/ESP8266Display-BME680) | Portable offline environmental monitor with ESP8266, OLED display, and BME680 sensor |
 
 ---
 
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sukmanariza&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukmanariza&layout=compact&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mysteriza&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mysteriza&layout=compact&hide_border=true" alt="Top languages" height="165" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sukmanariza&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=mysteriza&hide_border=true" alt="GitHub streak" />
 </div>
 
 ---
