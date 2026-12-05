@@ -83,6 +83,8 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/-Podman-892CA0?style=flat&logo=podman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 </td>
@@ -96,21 +98,11 @@ Interning at **Layanan Cerdas Indonesia**, working on web development and monito
 
 ---
 
-### 🔨 Now Building
-
-| Area | Repository | What it is |
-|---|---|---|
-| Firmware | [firmware](https://github.com/Mysteriza/firmware) | Fork of Bruce Firmware (ESP32), where I work on UI/UX and WiFi features |
-| Web | [CCTV-Monitoring](https://github.com/Mysteriza/CCTV-Monitoring) | Real-time CCTV monitoring for Bandung traffic, built with JavaScript and deployed on Cloudflare Pages |
-| IoT | [ESP8266Display-BME680](https://github.com/Mysteriza/ESP8266Display-BME680) | Portable offline environmental monitor with ESP8266, OLED display, and BME680 sensor |
-
----
-
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mysteriza&show_icons=true&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mysteriza&layout=compact&hide_border=true" alt="Top languages" height="165" />
+  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
 </div>
 
 <div align="center">
